@@ -1,0 +1,13 @@
+{
+  "name": "goflie-admin-v1",
+  "main": "worker.js",
+  "compatibility_date": "2026-07-25",
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "v2show",
+      "database_id": "d628356e-d1f7-4358-9c48-136e8d2482e4"
+    }
+  ]
+}
